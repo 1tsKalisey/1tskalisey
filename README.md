@@ -1,16 +1,16 @@
 <!-- Engineering Profile / V3. Local vector graphics, no third-party widgets. -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/hero-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/hero-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/hero-light.svg">
   <img src="./assets/profile-v3/hero-dark.svg" alt="Raúl Méndez — Full-stack developer. AI systems, automation and architecture. Barcelona, Spain." width="100%">
 </picture>
 
 I build full-stack applications, developer tooling and local-first AI systems. My focus is on practical software architecture, maintainability and automation. I am also studying computer engineering.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/work-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/work-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/work-light.svg">
   <img src="./assets/profile-v3/work-dark.svg" alt="Selected projects: BeonForge, MyFokinDashboard, AI Context Hub and GestionFondos." width="100%">
 </picture>
 
@@ -29,14 +29,14 @@ These descriptions include private work; the source code remains private.
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/stack-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/stack-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/stack-light.svg">
   <img src="./assets/profile-v3/stack-dark.svg" alt="Toolchain: Angular, React, TypeScript, C#, .NET, Python, FastAPI, Node.js, SQL, SQLite, Docker, Git, Codex, Claude Code and Ollama." width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/process-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/process-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-v3/process-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-v3/process-light.svg">
   <img src="./assets/profile-v3/process-dark.svg" alt="Engineering approach: define scope, build modular components, verify behavior and iterate through feedback." width="100%">
 </picture>
 
